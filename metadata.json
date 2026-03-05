@@ -1,0 +1,5 @@
+{
+  "name": "MBTI Diagnostics",
+  "description": "A calming, chat-based MBTI personality assessment tool with an admin dashboard for configuration and Google Sheets integration.",
+  "requestFramePermissions": []
+}
